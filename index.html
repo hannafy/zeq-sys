@@ -997,6 +997,12 @@ html{scrollbar-width:thin;scrollbar-color:rgba(255,194,14,.55) transparent;}
 .hero .vsl-inner{border-radius:14px;}
 @media (min-width:900px){.hero .hero-title{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:.35em;}.hero .hero-title .line-1{width:100%;}}
 </style>
+<style id="hide-bars">
+/* removed: back-to-top arrow, side scrollbar, top countdown bar + progress line */
+.fx-top,.topbar,.fx-progress{display:none!important;}
+html{scrollbar-width:none!important;}
+::-webkit-scrollbar{display:none!important;}
+</style>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
@@ -1071,13 +1077,13 @@ html{scrollbar-width:thin;scrollbar-color:rgba(255,194,14,.55) transparent;}
     <!-- 5. MAIN HERO -->
     <div class="hero-core">
       <h1 class="hero-title reveal" id="heroTitle">
-        <span class="line line-1">وصّل براندك من أقل من <span class="ht-num">100 ألف</span> في الشهر</span>
+        <span class="line line-1">وصّل براند الأثاث بتاعك من أقل من <span class="ht-num">100 ألف</span> في الشهر</span>
         <span class="line line-2">إلى <em class="hl">مليون جنيه شهريًا</em></span>
         <span class="line line-3"><span class="ht-pill"><i aria-hidden="true"></i>في <em class="hl">90 يوم</em></span></span>
       </h1>
 
       <div class="vsl-wrap" id="vsl">
-        <p class="vsl-kicker">قبل ما تزود ميزانية إعلاناتك، شوف الفيديو ده</p>
+        <p class="vsl-kicker">شوف الفيديو ده الأول، هيفهمك كل حاجة</p>
         <div class="glass vsl">
           <div class="vsl-inner">
             <!-- WISTIA VSL EMBED GOES HERE -->
