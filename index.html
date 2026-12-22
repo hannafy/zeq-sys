@@ -2248,5 +2248,20 @@ $('#tyBack').addEventListener('click', closeThanks);
 })();
 </script>
 
+<style id="video-focus">
+/* while the video plays: stop background effects */
+html.video-playing .fx-scene,html.video-playing .ambient,html.video-playing .fx-rocket{display:none!important;}
+html.video-playing *,html.video-playing *::before,html.video-playing *::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;}
+html.video-playing *:not(wistia-player),html.video-playing *::before,html.video-playing *::after{animation-play-state:paused!important;}
+</style>
+<script>
+(() => {
+  const v = document.querySelector('wistia-player'); if (!v) return;
+  const set = on => document.documentElement.classList.toggle('video-playing', on);
+  v.addEventListener('play', () => set(true));
+  v.addEventListener('pause', () => set(false));
+  v.addEventListener('ended', () => set(false));
+})();
+</script>
 </body>
 </html>
